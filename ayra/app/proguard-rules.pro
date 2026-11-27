@@ -1,0 +1,2 @@
+-keep class com.ayra.assistant.** { *; }
+-dontwarn com.google.firebase.**

@@ -1,0 +1,1 @@
+<resources><style name="Theme.AYRA" parent="android:Theme.Material.Light.NoActionBar"><item name="android:windowBackground">@android:color/black</item></style></resources>

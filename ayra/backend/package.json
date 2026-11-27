@@ -1,0 +1,19 @@
+{
+  "name": "ayra-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AYRA backend: Gemini key manager, server-side failover, Live relay. Keys live only in Secret Manager.",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@google-cloud/secret-manager": "^5.5.0",
+    "express": "^4.19.2",
+    "firebase-admin": "^12.4.0",
+    "ws": "^8.18.0"
+  },
+  "engines": { "node": ">=20" }
+}
